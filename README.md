@@ -1,2 +1,5 @@
 # Traffic-Light-Simulation
 A traffic light simulation using TinkerCAD for the circuit design and KiCAD for the schematic and PCB design.
+
+# Description
+This Arduino Project simulates a traffic light with a pedestrian button. When a pedestrian pushes the button (simulated by a force sensor), the normal flow of traffic gets interrupted to allow the people to cross. The next cycle continues as normal unless the button gets pressed again. In the given example, the green light cannot stay on for less than 8 seconds, therefore even if the pedestrian presses it before then, it will override the green light after this time has passed. This allows enough cars to pass, avoiding big traffic jams. Similarly, it can not stay on for more than 20 seconds. The red light stays on for 10 seconds, while warning pedestrians about changing 4 seconds before this duration ends. In order for the button to work, it needs to get pushed with a force of 2 Newtons. Since it is an analog sensor which returns values between 0 and 1023, its threshold is set to a value of 750.
